@@ -1,0 +1,14 @@
+services:
+  epicgames-freegames-node:
+    image: ghcr.io/claabs/epicgames-freegames-node
+    ports:
+      - "4000:3000"
+    volumes:
+      - /your/host/dir/config:/usr/app/config
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+    init: true
+    ipc: host
+    restart: unless-stopped
