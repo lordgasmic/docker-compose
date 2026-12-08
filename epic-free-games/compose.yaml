@@ -4,7 +4,7 @@ services:
     ports:
       - "4000:3000"
     volumes:
-      - /your/host/dir/config:/usr/app/config
+      - ./:/usr/app/config
     deploy:
       resources:
         limits:

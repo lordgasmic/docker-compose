@@ -1,0 +1,17 @@
+{
+  "cronSchedule": "0 0,6,12,18 * * *",
+  "webPortalConfig": {
+    "baseUrl": "https://epicgames.lordgasmic.com"
+  },
+  "accounts": [
+    {
+      "email": "nwellman99@yahoo.com"
+    }
+  ],
+  "notifiers": [
+    {
+      "type": "discord",
+      "webhookUrl": "https://discordapp.com/api/webhooks/1579952249487237263/38AuuCMDNN5RWPvJtTK9SDENvQ_isHPGtDzOUL5feK0joGRCDFhOmHn8qA8NQCqAUeUy"
+    }
+  ]
+}
